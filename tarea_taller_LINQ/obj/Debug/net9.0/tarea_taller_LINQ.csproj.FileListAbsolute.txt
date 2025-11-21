@@ -1,0 +1,14 @@
+C:\Users\alexi\Desktop\tarea_taller_LINQ\tarea_taller_LINQ\bin\Debug\net9.0\tarea_taller_LINQ.exe
+C:\Users\alexi\Desktop\tarea_taller_LINQ\tarea_taller_LINQ\bin\Debug\net9.0\tarea_taller_LINQ.deps.json
+C:\Users\alexi\Desktop\tarea_taller_LINQ\tarea_taller_LINQ\bin\Debug\net9.0\tarea_taller_LINQ.runtimeconfig.json
+C:\Users\alexi\Desktop\tarea_taller_LINQ\tarea_taller_LINQ\bin\Debug\net9.0\tarea_taller_LINQ.dll
+C:\Users\alexi\Desktop\tarea_taller_LINQ\tarea_taller_LINQ\bin\Debug\net9.0\tarea_taller_LINQ.pdb
+C:\Users\alexi\Desktop\tarea_taller_LINQ\tarea_taller_LINQ\obj\Debug\net9.0\tarea_taller_LINQ.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\alexi\Desktop\tarea_taller_LINQ\tarea_taller_LINQ\obj\Debug\net9.0\tarea_taller_LINQ.AssemblyInfoInputs.cache
+C:\Users\alexi\Desktop\tarea_taller_LINQ\tarea_taller_LINQ\obj\Debug\net9.0\tarea_taller_LINQ.AssemblyInfo.cs
+C:\Users\alexi\Desktop\tarea_taller_LINQ\tarea_taller_LINQ\obj\Debug\net9.0\tarea_taller_LINQ.csproj.CoreCompileInputs.cache
+C:\Users\alexi\Desktop\tarea_taller_LINQ\tarea_taller_LINQ\obj\Debug\net9.0\tarea_taller_LINQ.dll
+C:\Users\alexi\Desktop\tarea_taller_LINQ\tarea_taller_LINQ\obj\Debug\net9.0\refint\tarea_taller_LINQ.dll
+C:\Users\alexi\Desktop\tarea_taller_LINQ\tarea_taller_LINQ\obj\Debug\net9.0\tarea_taller_LINQ.pdb
+C:\Users\alexi\Desktop\tarea_taller_LINQ\tarea_taller_LINQ\obj\Debug\net9.0\tarea_taller_LINQ.genruntimeconfig.cache
+C:\Users\alexi\Desktop\tarea_taller_LINQ\tarea_taller_LINQ\obj\Debug\net9.0\ref\tarea_taller_LINQ.dll
